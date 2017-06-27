@@ -92,3 +92,5 @@ setShouldClearOnClose([true]);
 setShouldHideOnKeyboardClose([true]);
 
 setCursorDrawable([0]);
+
+setArrowOnly([false]);
